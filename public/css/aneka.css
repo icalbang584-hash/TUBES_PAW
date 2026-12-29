@@ -1,0 +1,518 @@
+/* ==========================================================
+   ANEKA FURNITURE — Tema Hangat, Halus & Mudah Dibaca
+   Dipakai bersama oleh halaman Pelanggan agar nyaman untuk semua usia
+   ========================================================== */
+:root {
+    --af-bg: #faf7f2;
+    --af-surface: #ffffff;
+    --af-soft: #f2eae0;
+    --af-soft-2: #e9dfd1;
+    --af-border: #e5dbce;
+    --af-primary: #7c5c43;       /* Cokelat kayu hangat */
+    --af-primary-dark: #634832;
+    --af-sage: #5e7a65;          /* Hijau sage kalem */
+    --af-sage-soft: #eaf1eb;
+    --af-terracotta: #b86b4b;    /* Terakota lembut untuk harga */
+    --af-terra-soft: #f9ece6;
+    --af-text: #3e352e;          /* Teks cokelat tua lembut (bukan hitam pekat) */
+    --af-muted: #756b62;
+    --af-radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    background: var(--af-bg);
+    color: var(--af-text);
+    font-family: 'Nunito Sans', 'Segoe UI', system-ui, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.55;
+}
+
+h1, h2, h3, h4, h5, h6, .brand-font {
+    font-family: 'Montserrat', 'Segoe UI', sans-serif;
+    color: var(--af-text);
+}
+
+a { color: var(--af-primary); transition: color .18s ease; }
+a:hover { color: var(--af-primary-dark); }
+
+/* ---------- Header Utama ---------- */
+.site-header {
+    background: var(--af-surface);
+    border-bottom: 1px solid var(--af-border);
+}
+.site-header .logo img { height: 48px; width: auto; display: block; }
+
+.search-box {
+    display: flex;
+    border: 1.5px solid var(--af-border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--af-bg);
+    transition: border-color .2s;
+}
+.search-box:focus-within {
+    border-color: var(--af-primary);
+    background: #fff;
+}
+.search-box input {
+    border: 0;
+    outline: 0;
+    padding: 10px 15px;
+    flex: 1;
+    min-width: 0;
+    font-size: 14.5px;
+    background: transparent;
+    color: var(--af-text);
+}
+.search-box button {
+    border: 0;
+    background: var(--af-primary);
+    color: #fff;
+    font-weight: 700;
+    padding: 0 20px;
+    font-size: 14px;
+    transition: background .2s;
+}
+.search-box button:hover { background: var(--af-primary-dark); }
+
+.head-action {
+    color: var(--af-text);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.head-action i { font-size: 24px; color: var(--af-primary); }
+.head-action small { display: block; font-weight: 400; color: var(--af-muted); font-size: 12px; line-height: 1.1; }
+
+.btn-masuk {
+    border: 1.5px solid var(--af-primary);
+    color: var(--af-primary);
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 7px 18px;
+    background: #fff;
+}
+.btn-masuk:hover { background: var(--af-soft); color: var(--af-primary-dark); }
+
+.btn-daftar {
+    background: var(--af-primary);
+    border: 1.5px solid var(--af-primary);
+    color: #fff;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 7px 18px;
+}
+.btn-daftar:hover { background: var(--af-primary-dark); border-color: var(--af-primary-dark); color: #fff; }
+
+/* ---------- Navigasi (Halus, Tidak Mepet, Tidak Hitam) ---------- */
+.main-nav {
+    background: var(--af-soft);
+    border-bottom: 1px solid var(--af-border);
+}
+.main-nav .navbar-nav {
+    gap: 10px;
+}
+.main-nav .nav-link {
+    color: var(--af-text);
+    font-weight: 600;
+    font-size: 14.5px;
+    padding: 13px 18px !important;
+    border-radius: 10px;
+    margin: 6px 0;
+    transition: background .18s ease, color .18s ease;
+}
+.main-nav .nav-link:hover {
+    background: var(--af-soft-2);
+    color: var(--af-primary-dark);
+}
+.main-nav .nav-link.active {
+    background: var(--af-primary);
+    color: #fff !important;
+}
+.main-nav .nav-link.hot {
+    background: #fff;
+    border: 1.5px solid var(--af-primary);
+    color: var(--af-primary);
+    padding: 8px 18px !important;
+    margin: 8px 0;
+}
+.main-nav .nav-link.hot:hover {
+    background: var(--af-primary);
+    color: #fff;
+}
+
+/* ---------- Tombol Umum ---------- */
+.btn-amber, .btn-kayu {
+    background: var(--af-primary);
+    color: #fff;
+    border: 1.5px solid var(--af-primary);
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 9px 20px;
+    transition: all .18s ease;
+}
+.btn-amber:hover, .btn-kayu:hover {
+    background: var(--af-primary-dark);
+    border-color: var(--af-primary-dark);
+    color: #fff;
+}
+.btn-soft {
+    background: var(--af-soft);
+    color: var(--af-text);
+    border: 1px solid var(--af-border);
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 9px 18px;
+}
+.btn-soft:hover { background: var(--af-soft-2); color: var(--af-text); }
+.btn-sage {
+    background: var(--af-sage);
+    color: #fff;
+    border: 0;
+    font-weight: 700;
+    border-radius: 10px;
+}
+.btn-sage:hover { background: #4d6653; color: #fff; }
+.text-kayu { color: var(--af-primary) !important; }
+.btn { border-radius: 10px; }
+
+/* ---------- Hero Beranda (Lembut & Hangat, Tidak Hitam) ---------- */
+.hero {
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 28px;
+    background: linear-gradient(125deg, #f3ebe0 0%, #eadfce 100%);
+    border: 1px solid var(--af-border);
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 12px;
+}
+.hero .inner { padding: 44px 42px; }
+.hero .kicker {
+    display: inline-block;
+    background: var(--af-sage-soft);
+    color: var(--af-sage);
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 30px;
+    margin-bottom: 14px;
+}
+.hero h1 { font-weight: 800; font-size: 2rem; line-height: 1.25; margin-bottom: 12px; color: var(--af-text); }
+.hero p { font-size: 1.02rem; color: var(--af-muted); margin-bottom: 24px; }
+.hero .collage {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    padding: 20px 22px 20px 0;
+    height: 100%;
+    min-height: 290px;
+}
+.hero .collage img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; display: block; }
+.hero .collage img:first-child { grid-row: 1 / span 2; }
+.btn-ghost {
+    background: #fff;
+    color: var(--af-primary);
+    font-weight: 700;
+    border: 1.5px solid var(--af-primary);
+    border-radius: 10px;
+    padding: 9px 20px;
+}
+.btn-ghost:hover { background: var(--af-soft); color: var(--af-primary-dark); }
+
+/* ---------- Langkah Pemesanan ---------- */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 32px; }
+.step {
+    background: #fff;
+    border: 1px solid var(--af-border);
+    border-radius: var(--af-radius);
+    padding: 18px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+.step .no {
+    flex: 0 0 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--af-soft);
+    color: var(--af-primary);
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+.step h6 { font-size: 14.5px; font-weight: 700; margin: 0 0 3px; }
+.step p { margin: 0; font-size: 13.5px; color: var(--af-muted); line-height: 1.45; }
+
+/* ---------- Sidebar Filter ---------- */
+.side-box {
+    background: #fff;
+    border: 1px solid var(--af-border);
+    border-radius: var(--af-radius);
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+.side-box .head {
+    background: var(--af-soft);
+    color: var(--af-text);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13.5px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--af-border);
+}
+.side-box .body { padding: 14px 16px; }
+.filter-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 12px;
+    border-radius: 10px;
+    color: var(--af-text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+.filter-link:hover { background: var(--af-bg); }
+.filter-link.active { background: var(--af-primary); color: #fff; }
+.filter-link.active small { color: rgba(255,255,255,.85); }
+.filter-link small { font-weight: 400; color: var(--af-muted); }
+
+/* ---------- Toolbar & Kartu Produk ---------- */
+.toolbar {
+    background: #fff;
+    border: 1px solid var(--af-border);
+    border-radius: var(--af-radius);
+    padding: 12px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+.toolbar select {
+    border: 1.5px solid var(--af-border);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 14px;
+    background: var(--af-bg);
+    color: var(--af-text);
+}
+
+.pcard {
+    background: #fff;
+    border: 1px solid var(--af-border);
+    border-radius: var(--af-radius);
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .22s ease, transform .22s ease;
+}
+.pcard:hover {
+    box-shadow: 0 10px 26px rgba(100, 75, 50, .10);
+    transform: translateY(-2px);
+}
+.pcard .pic {
+    position: relative;
+    display: block;
+    aspect-ratio: 1 / 1;
+    background: var(--af-soft);
+    overflow: hidden;
+}
+.pcard .pic img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.pcard:hover .pic img { transform: scale(1.04); }
+.pcard .tag {
+    position: absolute;
+    top: 12px; left: 12px;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 11px;
+    border-radius: 20px;
+}
+.tag.custom { background: var(--af-terra-soft); color: var(--af-terracotta); }
+.tag.ready { background: var(--af-sage-soft); color: var(--af-sage); }
+.pcard .info { padding: 16px; display: flex; flex-direction: column; flex: 1; }
+.pcard h3 { font-size: 15px; font-weight: 700; line-height: 1.38; margin: 0 0 6px; min-height: 41px; }
+.pcard h3 a { color: var(--af-text); text-decoration: none; }
+.pcard h3 a:hover { color: var(--af-primary); }
+.pcard .material { font-size: 13px; color: var(--af-muted); margin-bottom: 10px; }
+.price { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 17.5px; color: var(--af-terracotta); }
+.price small { font-family: 'Nunito Sans', sans-serif; font-weight: 600; font-size: 12.5px; color: var(--af-muted); }
+.pcard .actions { margin-top: auto; padding-top: 12px; display: flex; gap: 8px; }
+.btn-detail {
+    flex: 1; text-align: center;
+    border: 1.5px solid var(--af-border);
+    border-radius: 10px; padding: 8px 6px;
+    font-weight: 700; font-size: 13.5px;
+    color: var(--af-text); text-decoration: none; background: #fff;
+}
+.btn-detail:hover { background: var(--af-soft); color: var(--af-text); }
+.btn-pesan {
+    flex: 1; text-align: center;
+    background: var(--af-primary);
+    border: 1.5px solid var(--af-primary);
+    border-radius: 10px; padding: 8px 6px;
+    font-weight: 700; font-size: 13.5px;
+    color: #fff; text-decoration: none;
+}
+.btn-pesan:hover { background: var(--af-primary-dark); border-color: var(--af-primary-dark); color: #fff; }
+
+/* ---------- Detail Produk ---------- */
+.detail-pic { background: #fff; border: 1px solid var(--af-border); border-radius: 16px; overflow: hidden; }
+.detail-pic img { width: 100%; display: block; aspect-ratio: 1/1; object-fit: cover; }
+.spec { width: 100%; font-size: 15px; }
+.spec td { padding: 10px 0; border-bottom: 1px solid var(--af-border); }
+.spec td:first-child { color: var(--af-muted); width: 35%; }
+.spec td:last-child { font-weight: 600; }
+.pay-flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0; }
+.pay-flow div {
+    background: var(--af-soft);
+    border: 1px solid var(--af-border);
+    border-radius: 12px;
+    padding: 12px; font-size: 13px; text-align: center;
+}
+.pay-flow b { display: block; font-family: 'Montserrat', sans-serif; font-size: 15px; color: var(--af-primary); }
+
+/* ---------- Stepper Tracking Progres (Lebih Visual & Ramah) ---------- */
+.track-stepper {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    position: relative;
+    margin: 14px 0 8px;
+}
+.track-step {
+    text-align: center;
+    position: relative;
+}
+.track-step::before {
+    content: '';
+    position: absolute;
+    top: 17px;
+    left: -50%;
+    width: 100%;
+    height: 3px;
+    background: var(--af-border);
+    z-index: 0;
+}
+.track-step:first-child::before { display: none; }
+.track-step.done::before,
+.track-step.current::before { background: var(--af-sage); }
+
+.track-circle {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--af-bg);
+    border: 2px solid var(--af-border);
+    color: var(--af-muted);
+    display: inline-grid;
+    place-items: center;
+    font-size: 15px;
+    position: relative;
+    z-index: 1;
+    transition: all .2s;
+}
+.track-step.done .track-circle {
+    background: var(--af-sage);
+    border-color: var(--af-sage);
+    color: #fff;
+}
+.track-step.current .track-circle {
+    background: var(--af-primary);
+    border-color: var(--af-primary);
+    color: #fff;
+    box-shadow: 0 0 0 5px rgba(124, 92, 67, .16);
+}
+.track-label {
+    display: block;
+    font-size: 12px;
+    color: var(--af-muted);
+    margin-top: 6px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.track-step.done .track-label { color: var(--af-sage); }
+.track-step.current .track-label { color: var(--af-primary); font-weight: 700; }
+
+/* ---------- Ulasan Bintang ---------- */
+.star-gold { color: #d49b38; }
+.review-card {
+    background: #fff;
+    border: 1px solid var(--af-border);
+    border-radius: 14px;
+    padding: 18px;
+    height: 100%;
+}
+
+/* ---------- Komponen Bootstrap Umum ---------- */
+.card { border-radius: var(--af-radius); border: 1px solid var(--af-border); box-shadow: none !important; }
+.card-header.bg-white { background: #fff !important; border-bottom: 1px solid var(--af-border); }
+.card-header.bg-warning { background: var(--af-soft) !important; color: var(--af-text); border-bottom: 1px solid var(--af-border); }
+.form-control, .form-select {
+    border-radius: 10px;
+    border: 1.5px solid var(--af-border);
+    padding: .58rem .85rem;
+    color: var(--af-text);
+    background-color: #fff;
+}
+.form-control:focus, .form-select:focus {
+    border-color: var(--af-primary);
+    box-shadow: 0 0 0 .2rem rgba(124, 92, 67, .15);
+}
+.form-label { font-weight: 600; font-size: 14.5px; color: var(--af-text); }
+.table thead th { font-size: 12.5px; color: var(--af-muted); background: var(--af-bg); }
+.pagination .page-link { color: var(--af-primary); border-radius: 8px; margin: 0 2px; border-color: var(--af-border); }
+.pagination .active .page-link { background: var(--af-primary); border-color: var(--af-primary); color: #fff; }
+.crumb { font-size: 13px; color: var(--af-muted); }
+.crumb a { color: var(--af-muted); text-decoration: none; }
+.crumb a:hover { color: var(--af-primary); }
+
+/* ---------- Footer Biasa, Hangat & Sederhana ---------- */
+.site-footer {
+    background: var(--af-soft);
+    color: var(--af-text);
+    border-top: 1px solid var(--af-border);
+    margin-top: 48px;
+}
+.site-footer a { color: var(--af-primary); text-decoration: none; font-weight: 600; }
+.site-footer a:hover { text-decoration: underline; }
+.site-footer .copy {
+    background: var(--af-soft-2);
+    font-size: 13px;
+    color: var(--af-muted);
+    padding: 13px 0;
+    margin-top: 24px;
+}
+
+/* ---------- Responsif ---------- */
+@media (max-width: 991px) {
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .hero { grid-template-columns: 1fr; }
+    .hero .inner { padding: 30px 24px 12px; }
+    .hero .collage { padding: 8px 24px 24px; min-height: 220px; }
+    .main-nav .navbar-nav { gap: 2px; padding-bottom: 10px; }
+}
+@media (max-width: 767px) {
+    .track-stepper { grid-template-columns: repeat(3, 1fr); gap: 12px 6px; }
+    .track-step::before { display: none; }
+}
+@media (max-width: 575px) {
+    .steps { grid-template-columns: 1fr; }
+    .pay-flow { grid-template-columns: 1fr; }
+}
+@media print {
+    .no-print { display: none !important; }
+    body { background: #fff; }
+}
